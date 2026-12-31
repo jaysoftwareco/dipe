@@ -1,0 +1,8 @@
+{
+  "name": "dipe",
+  "version": "1.0.0",
+  "description": "Closed-loop DIPE x Intent 2D matrix workflow skill (docs, import, process, export) under one root Git repository with immutable import airlocks, export isolation, prompt archiving, and weekly vertical logs.",
+  "skills": [
+    "skills/dipe"
+  ]
+}

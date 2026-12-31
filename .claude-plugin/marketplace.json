@@ -1,0 +1,35 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dipe",
+  "owner": {
+    "name": "jagent",
+    "email": "jagent@jay.software"
+  },
+  "metadata": {
+    "description": "DIPE pure-Markdown Agent Skill marketplace catalog",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "dipe",
+      "description": "Closed-loop DIPE x Intent 2D matrix workflow skill (docs, import, process, export) under one root Git repository with immutable import airlocks, export isolation, prompt archiving, and weekly vertical logs.",
+      "version": "1.0.0",
+      "source": "./",
+      "license": "Apache-2.0",
+      "author": {
+        "name": "jagent",
+        "url": "https://jagent.jay.software"
+      },
+      "homepage": "https://jagent.jay.software",
+      "repository": "https://github.com/jaysoftwareco/dipe",
+      "category": "productivity",
+      "keywords": [
+        "dipe",
+        "agent-skills",
+        "workflow",
+        "documentation",
+        "git-workflow"
+      ]
+    }
+  ]
+}

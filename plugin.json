@@ -1,0 +1,20 @@
+{
+  "name": "dipe",
+  "displayName": "DIPE Project Paradigm",
+  "description": "Closed-loop DIPE x Intent 2D matrix workflow skill (docs, import, process, export) under one root Git repository with immutable import airlocks, export isolation, prompt archiving, and weekly vertical logs.",
+  "version": "1.0.0",
+  "author": {
+    "name": "jagent",
+    "url": "https://jagent.jay.software"
+  },
+  "homepage": "https://jagent.jay.software",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jaysoftwareco/dipe.git"
+  },
+  "suggestedPrompts": [
+    "Initialize a new DIPE project structure here",
+    "Run a DIPE-DD feasibility test for this idea",
+    "Review and update docs/D002_Master_Index.md glossary entries"
+  ]
+}
